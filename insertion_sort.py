@@ -1,3 +1,4 @@
+# Insertion Sort Algorithm - MSCS532 Assignment 1
 def insertion_sort_desc(arr):
     # Traverse through the array
     for i in range(1, len(arr)):
@@ -21,4 +22,5 @@ numbers = [12, 5, 9, 3, 15, 7]
 sorted_numbers = insertion_sort_desc(numbers)
 
 print("Sorted in decreasing order:")
+
 print(sorted_numbers)
